@@ -1,13 +1,17 @@
 [gd_scene format=3 uid="uid://0v8sfw83dnko"]
 
 [ext_resource type="Script" uid="uid://d2mau2pfvn0m4" path="res://code/player.gd" id="1_ieiey"]
+[ext_resource type="Texture2D" uid="uid://c6qynw6qewdtp" path="res://image/player.png" id="2_h3l25"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_d80ht"]
+radius = 206.0097
 
-[node name="Player" type="Area2D" unique_id=1980216752]
+[node name="Player" type="Area2D" unique_id=1980216752 groups=["ship"]]
+scale = Vector2(0.1, 0.1)
 script = ExtResource("1_ieiey")
 
 [node name="Collition" type="CollisionShape2D" parent="." unique_id=986765498]
 shape = SubResource("CircleShape2D_d80ht")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=680068967]
+texture = ExtResource("2_h3l25")
