@@ -27,6 +27,7 @@ project/assembly_name="Huss Valley"
 [global_group]
 
 ship="Player"
+enemy=""
 
 [input]
 

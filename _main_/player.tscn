@@ -15,3 +15,27 @@ shape = SubResource("CircleShape2D_d80ht")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=680068967]
 texture = ExtResource("2_h3l25")
+
+[node name="UI" type="Control" parent="." unique_id=1790089786]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="UI" unique_id=1672285864]
+layout_mode = 0
+offset_left = -50.0
+offset_top = -390.00024
+offset_right = 89.999985
+offset_bottom = -350.00024
+text = "1111"
+
+[node name="ProgressBar" type="ProgressBar" parent="UI" unique_id=1161226513]
+layout_mode = 0
+offset_left = -170.0
+offset_top = -330.0
+offset_right = 219.99997
+offset_bottom = -213.0
+show_percentage = false
+
+[connection signal="area_entered" from="." to="." method="_damage"]

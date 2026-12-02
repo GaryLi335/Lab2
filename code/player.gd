@@ -16,7 +16,7 @@ func set_health(new_health: int) -> void:
 	if health < 0:
 		health = 0
 		queue_free()
-	
+	get_node("UI/ProgressBar").value = health
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -39,3 +39,9 @@ func _process(delta: float) -> void:
 	var viewport_size := get_viewport_rect().size
 	position.x = wrapf(position.x, 0, viewport_size.x)
 	position.y = wrapf(position.y, 0, viewport_size.y)
+
+
+func _damage(area: Area2D) -> void:
+	pass # Replace with function body.
+	if area.is_in_group("enemy"):
+		set_health(health - 10)
