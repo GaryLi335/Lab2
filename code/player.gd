@@ -24,8 +24,8 @@ func _process(delta: float) -> void:
 	if health <= 0:
 		queue_free()
 	var direction := Vector2(0, 0)
-	direction.x = Input.get_axis("move_left", "move_right")
-	direction.y = Input.get_axis("move_up", "move_down")
+	direction.x = Input.get_axis("left", "right")
+	direction.y = Input.get_axis("up", "down")
 	if direction.length() > 1.0:
 		direction = direction.normalized()
 

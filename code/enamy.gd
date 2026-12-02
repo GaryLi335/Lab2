@@ -1,7 +1,7 @@
 extends Node2D
 var i := false
 var ship: Node2D
-var speed = 100.0
+var speed = 500.0
 func _ready() -> void:
 	ship = get_tree().get_first_node_in_group("ship")#(Godot Docs – 4.2 Branch, n.d.)
 func _process(delta: float) -> void:
