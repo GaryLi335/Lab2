@@ -1,14 +1,16 @@
 [gd_scene format=3 uid="uid://b8vkscortndlq"]
 
 [ext_resource type="Script" uid="uid://bqjiscwkgk2o6" path="res://code/enamy.gd" id="1_q0wcl"]
-[ext_resource type="Texture2D" uid="uid://0me2ncmi2a1d" path="res://image/3096795-200 (1).png" id="2_q0wcl"]
+[ext_resource type="Texture2D" uid="uid://dmkpongivk5fk" path="res://image/enemy.png" id="2_d5iat"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_pf0ki"]
+radius = 190.26297
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7kax6"]
-radius = 1.2
+radius = 84.339264
 
 [node name="enemy" type="Area2D" unique_id=1908580882]
+scale = Vector2(0.1, 0.1)
 script = ExtResource("1_q0wcl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=682917458]
@@ -16,8 +18,7 @@ shape = SubResource("CircleShape2D_pf0ki")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=879467550]
 position = Vector2(5.9604645e-08, 0)
-scale = Vector2(0.32875004, 0.49875006)
-texture = ExtResource("2_q0wcl")
+texture = ExtResource("2_d5iat")
 
 [node name="enemy\'s detect" type="Area2D" parent="." unique_id=344972147]
 
