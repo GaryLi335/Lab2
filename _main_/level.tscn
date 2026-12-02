@@ -7,13 +7,13 @@
 [node name="Level" type="Node2D" unique_id=56284565]
 
 [node name="Player" parent="." unique_id=1980216752 instance=ExtResource("1_m6xfo")]
-position = Vector2(323.0001, 314)
+position = Vector2(396.00006, 314.00003)
 
 [node name="enemy" parent="." unique_id=1908580882 instance=ExtResource("2_dx3et")]
 position = Vector2(232, 144)
 
 [node name="Backround" type="Sprite2D" parent="." unique_id=879865195]
 z_index = -10
-position = Vector2(356, 236)
+position = Vector2(374, 231)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("3_ffl4j")
