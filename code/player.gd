@@ -4,6 +4,10 @@ var max_speed := 1200.0
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
 var health := 50
+var boost_speed := 1800.0
+var normal_speed := 1200.0
+var can_boost := false
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -39,3 +43,9 @@ func _process(delta: float) -> void:
 	var viewport_size := get_viewport_rect().size
 	position.x = wrapf(position.x, 0, viewport_size.x)
 	position.y = wrapf(position.y, 0, viewport_size.y)
+	
+	if Input.is_action_just_pressed("boost") and can_boost:
+		max_speed=boost_speed
+		get_node("Timer").start()
+		can_boost = false
+		
