@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://0v8sfw83dnko" path="res://_main_/player.tscn" id="1_m6xfo"]
 [ext_resource type="PackedScene" uid="uid://b8vkscortndlq" path="res://_main_/enemy.tscn" id="2_dx3et"]
-[ext_resource type="Texture2D" uid="uid://cm8ouwvoq5xsv" path="res://image/backround.png" id="3_ffl4j"]
+[ext_resource type="Texture2D" uid="uid://cbqjjisel07dr" path="res://image/360_F_266510645_oPn4QXPoHLS77ADPUawxHktJXkwueshI.jpg" id="3_ffl4j"]
 
 [node name="Level" type="Node2D" unique_id=56284565]
 
@@ -12,8 +12,8 @@ position = Vector2(396.00006, 314.00003)
 [node name="enemy" parent="." unique_id=1908580882 instance=ExtResource("2_dx3et")]
 position = Vector2(232, 144)
 
-[node name="Backround" type="Sprite2D" parent="." unique_id=879865195]
-z_index = -10
-position = Vector2(374, 231)
-scale = Vector2(0.2, 0.2)
+[node name="360F266510645OPn4qxPoHls77adpUawxHktJXkwueshI" type="Sprite2D" parent="." unique_id=1001290906]
+z_index = -1
+position = Vector2(580, 324)
+scale = Vector2(2.1370373, 1.8000001)
 texture = ExtResource("3_ffl4j")
