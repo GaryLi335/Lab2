@@ -3,11 +3,11 @@ extends Area2D
 var max_speed := 1200.0
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
-var health := 50
+var health := 100
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	set_health(50)
+	set_health(100)
 
 func set_health(new_health: int) -> void:
 	health = new_health
