@@ -14,5 +14,5 @@ position = Vector2(232, 144)
 
 [node name="Backround" type="Sprite2D" parent="." unique_id=879865195]
 z_index = -10
-position = Vector2(374, 231)
+position = Vector2(354, 95)
 texture = ExtResource("3_ffl4j")
