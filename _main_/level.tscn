@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://0v8sfw83dnko" path="res://_main_/player.tscn" id="1_m6xfo"]
 [ext_resource type="PackedScene" uid="uid://b8vkscortndlq" path="res://_main_/enemy.tscn" id="2_dx3et"]
 [ext_resource type="Texture2D" uid="uid://cm8ouwvoq5xsv" path="res://image/backround.png" id="3_ffl4j"]
+[ext_resource type="PackedScene" uid="uid://c3g4xbu40gntr" path="res://_main_/enemy_spawner.tscn" id="4_cu4ib"]
 
 [node name="Level" type="Node2D" unique_id=56284565]
 
@@ -16,3 +17,5 @@ position = Vector2(232, 144)
 z_index = -10
 position = Vector2(374, 231)
 texture = ExtResource("3_ffl4j")
+
+[node name="EnemySpawner" parent="." unique_id=187907031 instance=ExtResource("4_cu4ib")]
