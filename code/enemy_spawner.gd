@@ -26,5 +26,3 @@ func _on_timer_timeout() -> void:
 		enemy_instance.position = Vector2(0, randf_range(0, viewport_size.y))
 	else:
 		enemy_instance.position = Vector2(viewport_size.x, randf_range(0, viewport_size.y))
-	
-	
