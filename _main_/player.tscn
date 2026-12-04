@@ -38,4 +38,12 @@ offset_right = 219.99997
 offset_bottom = -213.0
 show_percentage = false
 
+[node name="Timer" type="Timer" parent="." unique_id=1798957999]
+wait_time = 0.065
+one_shot = true
+
+[node name="cooldown" type="Timer" parent="." unique_id=983893637]
+one_shot = true
+
 [connection signal="area_entered" from="." to="." method="_damage"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

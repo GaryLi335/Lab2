@@ -4,7 +4,9 @@ var max_speed := 1200.0
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
 var health := 50
-
+var boost_speed := 1800.0
+var normal_speed := 1200.0
+var can_move := true
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	set_health(50)
@@ -23,15 +25,22 @@ func set_health(new_health: int) -> void:
 func _process(delta: float) -> void:
 	if health <= 0:
 		queue_free()
-	var direction := Vector2(0, 0)
-	direction.x = Input.get_axis("left", "right")
-	direction.y = Input.get_axis("up", "down")
-	if direction.length() > 1.0:
-		direction = direction.normalized()
+	
+	if can_move:
+		var direction := Vector2(0, 0)
+		direction.x = Input.get_axis("left", "right")
+		direction.y = Input.get_axis("up", "down")
+		if direction.length() > 1.0:
+			direction = direction.normalized()
+		if(Input.is_action_just_pressed("Boost")):
+			can_move = false
+			max_speed = boost_speed
+			get_node("Timer").start()
+			velocity = max_speed * direction
 
-	var desired_velocity := max_speed * direction
-	var steering := desired_velocity - velocity
-	velocity += steering * steering_factor * delta
+		var desired_velocity := max_speed * direction
+		var steering := desired_velocity - velocity
+		velocity += steering * steering_factor * delta
 	position += velocity * delta
 
 	
@@ -45,3 +54,11 @@ func _damage(area: Area2D) -> void:
 	pass # Replace with function body.
 	if area.is_in_group("enemy"):
 		set_health(health - 10)
+
+func _on_timer_timeout() -> void:
+	max_speed = normal_speed
+	can_move = true
+
+	
+
+	
