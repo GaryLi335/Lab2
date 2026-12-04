@@ -10,7 +10,6 @@ radius = 206.0097
 bg_color = Color(0.4942578, 0.8359802, 0.833608, 1)
 
 [node name="Player" type="Area2D" unique_id=1980216752 groups=["ship"]]
-scale = Vector2(0.1, 0.1)
 script = ExtResource("1_ieiey")
 
 [node name="Collition" type="CollisionShape2D" parent="." unique_id=986765498]

@@ -9,9 +9,11 @@
 
 [node name="Player" parent="." unique_id=1980216752 instance=ExtResource("1_m6xfo")]
 position = Vector2(396.00006, 314.00003)
+scale = Vector2(0.15, 0.15)
 
 [node name="enemy" parent="." unique_id=1908580882 instance=ExtResource("2_dx3et")]
 position = Vector2(232, 144)
+scale = Vector2(0.15, 0.15)
 
 [node name="Backround" type="Sprite2D" parent="." unique_id=879865195]
 z_index = -10
