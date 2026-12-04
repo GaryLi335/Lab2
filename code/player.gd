@@ -58,7 +58,3 @@ func _damage(area: Area2D) -> void:
 func _on_timer_timeout() -> void:
 	max_speed = normal_speed
 	can_move = true
-
-	
-
-	

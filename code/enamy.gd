@@ -5,8 +5,6 @@ var speed = 500.0
 func _ready() -> void:
 	ship = get_tree().get_first_node_in_group("ship")#(Godot Docs – 4.2 Branch, n.d.)
 func _process(delta: float) -> void:
-	
-	
 	if i and ship != null:
 		var direction = (ship.global_position - global_position).normalized()#(Godot Docs – 4.2 Branch, n.d.)
 		var viewport_size := get_viewport_rect().size
