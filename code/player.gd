@@ -10,7 +10,6 @@ var can_move := true
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	set_health(100)
-
 func set_health(new_health: int) -> void:
 	health = new_health
 	if health > 100:

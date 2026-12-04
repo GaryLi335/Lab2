@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://b0xpjncug1hlr"]
 
 [ext_resource type="PackedScene" uid="uid://0v8sfw83dnko" path="res://_main_/player.tscn" id="1_m6xfo"]
-[ext_resource type="PackedScene" uid="uid://b8vkscortndlq" path="res://_main_/enemy.tscn" id="2_dx3et"]
 [ext_resource type="Texture2D" uid="uid://cm8ouwvoq5xsv" path="res://image/backround.png" id="3_ffl4j"]
 [ext_resource type="PackedScene" uid="uid://c3g4xbu40gntr" path="res://_main_/enemy_spawner.tscn" id="4_cu4ib"]
 
@@ -9,10 +8,6 @@
 
 [node name="Player" parent="." unique_id=1980216752 instance=ExtResource("1_m6xfo")]
 position = Vector2(396.00006, 314.00003)
-scale = Vector2(0.15, 0.15)
-
-[node name="enemy" parent="." unique_id=1908580882 instance=ExtResource("2_dx3et")]
-position = Vector2(232, 144)
 scale = Vector2(0.15, 0.15)
 
 [node name="Backround" type="Sprite2D" parent="." unique_id=879865195]
