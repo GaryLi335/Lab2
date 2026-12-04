@@ -7,10 +7,10 @@
 radius = 190.26297
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7kax6"]
-radius = 84.339264
+radius = 1326.3862
 
 [node name="enemy" type="Area2D" unique_id=1908580882 groups=["enemy"]]
-scale = Vector2(0.1, 0.1)
+scale = Vector2(0.02, 0.02)
 script = ExtResource("1_q0wcl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=682917458]
