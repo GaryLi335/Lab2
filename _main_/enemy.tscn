@@ -7,7 +7,7 @@
 radius = 190.26297
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7kax6"]
-radius = 346.404
+radius = 8660.643
 
 [node name="enemy" type="Area2D" unique_id=1908580882 groups=["enemy"]]
 scale = Vector2(0.07, 0.07)
@@ -23,7 +23,6 @@ texture = ExtResource("2_d5iat")
 [node name="enemy\'s detect" type="Area2D" parent="." unique_id=344972147]
 
 [node name="colltion of attack" type="CollisionShape2D" parent="enemy\'s detect" unique_id=862785688]
-scale = Vector2(30, 30)
 shape = SubResource("CircleShape2D_7kax6")
 
 [connection signal="area_entered" from="enemy\'s detect" to="." method="_on_enemys_detect_area_entered"]
