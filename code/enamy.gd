@@ -1,4 +1,4 @@
-extends Node2D
+extends Area2D
 var i := false
 var ship: Node2D
 var speed = 500.0
@@ -7,7 +7,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if i and ship != null:
 		var direction = (ship.global_position - global_position).normalized()#(Godot Docs – 4.2 Branch, n.d.)
-		var viewport_size := get_viewport_rect().size
+		var viewport_size := get_viewport_rect().size+ + Vector2(200,200)
 		global_rotation = direction.angle() #(Godot Docs – 4.2 Branch, n.d.)
 		global_position += direction * speed * delta#(Godot Docs – 4.2 Branch, n.d.)
 		
