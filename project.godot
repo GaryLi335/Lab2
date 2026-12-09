@@ -28,6 +28,7 @@ project/assembly_name="Huss Valley"
 
 ship="Player"
 enemy=""
+ItemHealthPack=""
 
 [input]
 
