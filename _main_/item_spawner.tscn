@@ -4,3 +4,7 @@
 
 [node name="Item_spawner" type="Node2D" unique_id=2030189679]
 script = ExtResource("1_1d3er")
+
+[node name="Timer" type="Timer" parent="." unique_id=1924989127]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
