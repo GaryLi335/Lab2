@@ -11,6 +11,7 @@ bg_color = Color(0.4942578, 0.8359802, 0.833608, 1)
 
 [node name="Player" type="Area2D" unique_id=1980216752 groups=["ship"]]
 z_index = 2
+collision_mask = 65535
 script = ExtResource("1_ieiey")
 
 [node name="Collition" type="CollisionShape2D" parent="." unique_id=986765498]
