@@ -1,13 +1,20 @@
 [gd_scene format=3 uid="uid://ry1rs38cc3ml"]
 
 [ext_resource type="Script" uid="uid://b802w01ifjtje" path="res://code/Item_pickup.gd" id="1_rse1g"]
+[ext_resource type="Texture2D" uid="uid://4mmnspqpephv" path="res://image/healthPack.png" id="2_nxi4b"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_giis2"]
+radius = 63.28507
 
-[node name="ItemHealthPack" type="Area2D" unique_id=1593544137 groups=["ItemHealthPack"]]
+[node name="ItemHealthPack" type="Area2D" unique_id=350111394 groups=["ItemHealthPack"]]
+scale = Vector2(0.25, 0.25)
 script = ExtResource("1_rse1g")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=6887892]
 shape = SubResource("CircleShape2D_giis2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=602286619]
+position = Vector2(-11, 9)
+texture = ExtResource("2_nxi4b")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
