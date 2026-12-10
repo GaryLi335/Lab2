@@ -7,7 +7,9 @@
 radius = 63.28507
 
 [node name="ItemHealthPack" type="Area2D" unique_id=350111394 groups=["ItemHealthPack"]]
+z_index = 1
 scale = Vector2(0.25, 0.25)
+collision_layer = 4
 script = ExtResource("1_rse1g")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=6887892]

@@ -10,7 +10,9 @@ radius = 190.26297
 radius = 8660.643
 
 [node name="enemy" type="Area2D" unique_id=1908580882 groups=["enemy"]]
+z_index = 1
 scale = Vector2(0.15, 0.15)
+collision_layer = 2
 script = ExtResource("1_q0wcl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=682917458]
