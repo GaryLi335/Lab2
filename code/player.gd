@@ -53,6 +53,8 @@ func _damage(area: Area2D) -> void:
 	pass # Replace with function body.
 	if area.is_in_group("enemy"):
 		set_health(health - 10)
+	if area.is_in_group("ItemHealthPack"):
+		set_health(health + 20)
 
 func _on_timer_timeout() -> void:
 	max_speed = normal_speed
